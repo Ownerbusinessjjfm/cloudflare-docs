@@ -1,0 +1,21 @@
+
+Navigation Menu
+Ownerbusinessjjfm
+cloudflare-docs
+
+Copilot Chat
+Ownerbusinessjjfm/cloudflare-docs
+Help me fix all this
+It seems there are no active alerts or configurations provided for Dependabot or other security features in the repository Ownerbusinessjjfm/cloudflare-docs. To fix or improve your repository's security settings:
+
+Enable Dependabot:
+
+Navigate to your repository's "Settings."
+Under "Code Security and Analysis," enable Dependabot alerts and security updates.
+Review Dependencies:
+
+Run npm audit or similar commands in your project to identify vulnerable dependencies locally.
+Update those dependencies to secure versions.
+Set Up CodeQL Analysis:
+
+Enable CodeQL under "Security & Code Analysis" in the repository settings for static code analysis.
